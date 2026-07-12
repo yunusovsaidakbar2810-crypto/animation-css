@@ -1,0 +1,88 @@
+* {
+  font-family: sans-serif;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+.sec1 {
+  width: 500px;
+  height: 1382px;
+  margin-left: 35%;
+  border-radius: 40px;
+  background-color: black;
+}
+/* 1 */
+@keyframes sev {
+  0% {
+    background-color: red;
+  }
+  100% {
+    background-color: red;
+  }
+}
+/* 2 */
+@keyframes sevtofor {
+  0% {
+    background-color: yellow;
+  }
+  100% {
+    background-color: yellow;
+  }
+}
+/* 3 */
+@keyframes sevtofor1 {
+  0% {
+    background-color: green;
+  }
+  100% {
+    background-color: green;
+  }
+}
+.sec-div1 {
+  width: 450px;
+  height: 450px;
+  margin-top: 30px;
+  margin-left: 24.5px;
+  border-radius: 250px;
+  background-color: grey;
+
+  animation-name: "sev";
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation-iteration-count: 3;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+.sec-div2 {
+  width: 450px;
+  height: 450px;
+  margin-top: 15px;
+  margin-left: 24.5px;
+  border-radius: 250px;
+  background-color: grey;
+
+  animation-name: "sevtofor";
+  animation-duration: 3s;
+  animation-delay: 3s;
+  animation-iteration-count: 3;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+.sec-div3 {
+  width: 450px;
+  height: 450px;
+  margin-top: 15px;
+  margin-left: 24.5px;
+  border-radius: 250px;
+  background-color: grey;
+
+  animation-name: "sevtofor1";
+  animation-duration: 4s;
+  animation-delay: 4s;
+  animation-iteration-count: 3;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
